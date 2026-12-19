@@ -61,7 +61,6 @@ function ProductDetail({ addToCart }) {
             });
             setReviewForm({ rating: 5, comment: '' });
             fetchProduct(); // Refresh reviews
-            alert("Review submitted! Thank you for your feedback.");
         } catch (err) {
             setError(err.response?.data?.message || 'Failed to submit review');
         } finally {
@@ -99,7 +98,7 @@ function ProductDetail({ addToCart }) {
                             )}
                             <div className="main-image">
                                 <img
-                                    src={product.images?.[selectedImage]?.imageUrl || 'https://via.placeholder.com/500'}
+                                    src={product.images?.[selectedImage]?.imageUrl || '/products/placeholder.svg'}
                                     alt={product.name}
                                     key={selectedImage} // Force re-animation on image change
                                 />
@@ -116,12 +115,12 @@ function ProductDetail({ addToCart }) {
                                     <Star
                                         key={i}
                                         size={20}
-                                        fill={i < Math.round(product.averageRating || 0) ? '#fbbf24' : 'none'}
-                                        color="#fbbf24"
+                                        fill={i < Math.round(product.averageRating || 0) ? '#e0a800' : 'none'}
+                                        color="#e0a800"
                                     />
                                 ))}
                             </div>
-                            <span className="review-count">{product.reviews?.length || 0} reviews</span>
+                            <span className="review-count">{product.reviews?.length || 0} {(product.reviews?.length || 0) === 1 ? 'review' : 'reviews'}</span>
                         </div>
 
                         <div className="product-price">
@@ -189,8 +188,8 @@ function ProductDetail({ addToCart }) {
                                                 >
                                                     <Star
                                                         size={24}
-                                                        fill={star <= reviewForm.rating ? '#fbbf24' : 'none'}
-                                                        color="#fbbf24"
+                                                        fill={star <= reviewForm.rating ? '#e0a800' : 'none'}
+                                                        color="#e0a800"
                                                     />
                                                 </button>
                                             ))}
@@ -235,8 +234,8 @@ function ProductDetail({ addToCart }) {
                                                     <Star
                                                         key={i}
                                                         size={14}
-                                                        fill={i < review.rating ? '#fbbf24' : 'none'}
-                                                        color="#fbbf24"
+                                                        fill={i < review.rating ? '#e0a800' : 'none'}
+                                                        color="#e0a800"
                                                     />
                                                 ))}
                                             </div>

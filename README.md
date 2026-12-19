@@ -2,21 +2,29 @@
 
 A full-stack e-commerce application built with Spring Boot and React. It covers a product catalogue, cart, JWT authentication, order history, a basic checkout flow with Stripe and M-Pesa payment hooks, customer reviews and an admin dashboard.
 
-![ShopHub product catalogue preview](screenshots/preview.png)
+![ShopHub storefront preview](screenshots/preview.png)
 
 ## Screenshots
 
 ### Home Page
 ![Home Page](screenshots/home.png)
 
-### Product Catalog
-![Product Catalog](screenshots/products.png)
+### Product Catalogue
+![Product Catalogue](screenshots/products.png)
 
 ### Product Details
 ![Product Details](screenshots/product_details.png)
 
+### Cart and Checkout
+![Shopping Cart](screenshots/cart.png)
+![Checkout](screenshots/checkout.png)
+
 ### Orders
 ![Orders](screenshots/orders.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin.png)
+![Admin Product Management](screenshots/admin-products.png)
 
 ## Features
 
@@ -47,7 +55,9 @@ ecommerce-backend/    Spring Boot REST API
     application.yml
     db/migration/     Flyway scripts
 ecommerce-frontend/   React + Vite UI
+  public/products/    Product illustrations used by the seed catalogue
   src/
+    assets/fonts/     Self-hosted Schibsted Grotesk and Spline Sans Mono
     components/
     pages/
     services/
@@ -65,6 +75,8 @@ CREATE DATABASE ecommerce_db;
 CREATE USER ecommerce_user WITH PASSWORD 'your_password';
 GRANT ALL PRIVILEGES ON DATABASE ecommerce_db TO ecommerce_user;
 ```
+
+Flyway applies the schema (`V1`–`V3`), the demo catalogue (`V4`), and the local product image and copy updates (`V5`) on startup.
 
 ### 2. Backend
 
@@ -111,3 +123,4 @@ See `API_DOCUMENTATION.md` for the endpoint reference.
 ## Notes
 
 - Payment providers are wired for test mode; real transactions require your own Stripe and M-Pesa credentials.
+- The catalogue images in `ecommerce-frontend/public/products/` are flat vector illustrations created for the demo seed data.

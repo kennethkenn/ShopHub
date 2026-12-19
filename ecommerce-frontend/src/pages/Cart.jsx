@@ -33,7 +33,7 @@ function Cart({ cart, updateQuantity, removeItem }) {
                         {cart.map(item => (
                             <div key={item.id} className="cart-item card">
                                 <img
-                                    src={item.images?.[0]?.imageUrl || 'https://via.placeholder.com/100'}
+                                    src={item.images?.[0]?.imageUrl || '/products/placeholder.svg'}
                                     alt={item.name}
                                     className="cart-item-image"
                                 />

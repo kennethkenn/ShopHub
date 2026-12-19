@@ -57,8 +57,8 @@ function Login({ setUser }) {
         <div className="auth-page">
             <div className="auth-container">
                 <div className="auth-card card">
-                    <h1>Welcome Back</h1>
-                    <p className="auth-subtitle">Sign in to your account</p>
+                    <h1>Sign in</h1>
+                    <p className="auth-subtitle">Use your ShopHub account to continue.</p>
 
                     {error && <div className="error-message">{error}</div>}
 
@@ -92,7 +92,7 @@ function Login({ setUser }) {
                         </div>
 
                         <button type="submit" className="btn btn-primary btn-full" disabled={loading}>
-                            {loading ? 'Signing in...' : 'Sign In'}
+                            {loading ? 'Signing in...' : 'Sign in'}
                         </button>
                     </form>
 

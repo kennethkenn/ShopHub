@@ -69,8 +69,8 @@ function Register({ setUser }) {
         <div className="auth-page">
             <div className="auth-container">
                 <div className="auth-card card">
-                    <h1>Create Account</h1>
-                    <p className="auth-subtitle">Join us today</p>
+                    <h1>Create account</h1>
+                    <p className="auth-subtitle">Save your cart and track your orders.</p>
 
                     {error && <div className="error-message">{error}</div>}
 
@@ -151,7 +151,7 @@ function Register({ setUser }) {
                         </div>
 
                         <button type="submit" className="btn btn-primary btn-full" disabled={loading}>
-                            {loading ? 'Creating account...' : 'Create Account'}
+                            {loading ? 'Creating account...' : 'Create account'}
                         </button>
                     </form>
 

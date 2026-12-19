@@ -4,7 +4,7 @@ import { CreditCard, Smartphone } from 'lucide-react';
 import api from '../services/api';
 import './Checkout.css';
 
-function Checkout({ cart, clearCart, showToast }) {
+function Checkout({ cart, cartReady, clearCart, showToast }) {
     const navigate = useNavigate();
     const [paymentMethod, setPaymentMethod] = useState('STRIPE');
     const [loading, setLoading] = useState(false);
@@ -22,10 +22,10 @@ function Checkout({ cart, clearCart, showToast }) {
     const total = subtotal + shipping;
 
     useEffect(() => {
-        if (cart.length === 0) {
+        if (cartReady && cart.length === 0) {
             navigate('/cart');
         }
-    }, [cart.length, navigate]);
+    }, [cart.length, cartReady, navigate]);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -193,7 +193,7 @@ function Checkout({ cart, clearCart, showToast }) {
 
                         {cart.map(item => (
                             <div key={item.id} className="summary-item">
-                                <img src={item.images?.[0]?.imageUrl || 'https://via.placeholder.com/60'} alt={item.name} />
+                                <img src={item.images?.[0]?.imageUrl || '/products/placeholder.svg'} alt={item.name} />
                                 <div className="item-info">
                                     <p>{item.name}</p>
                                     <span>Qty: {item.quantity}</span>

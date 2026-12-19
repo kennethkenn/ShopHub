@@ -1,213 +1,164 @@
 .products-page {
-    padding: 3rem 0 3.5rem;
-    background: linear-gradient(135deg, var(--background) 0%, var(--surface) 100%);
+    padding: 32px 0 48px;
 }
 
 .products-header {
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 1.5rem;
-    margin-bottom: 2rem;
+    gap: 16px;
     flex-wrap: wrap;
+    margin-bottom: 18px;
 }
 
 .products-header h1 {
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-    font-weight: 800;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
     color: var(--text);
-    position: relative;
-    padding-bottom: 1rem;
-}
-
-.products-header h1::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 60px;
-    height: 4px;
-    background: linear-gradient(90deg, var(--primary), var(--secondary));
-    border-radius: 2px;
+    margin-bottom: 4px;
 }
 
 .products-header p {
-    color: var(--text-light);
-    font-size: 1rem;
+    font-size: 13.5px;
+    color: var(--muted);
 }
 
 .products-toolbar {
     display: flex;
-    justify-content: flex-start;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    padding: 1rem;
-    border: 2px solid var(--border);
-    border-radius: 0.9rem;
-    background: var(--surface-strong);
     flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
 
 .products-toolbar select {
-    border: 2px solid var(--border);
-    border-radius: 0.65rem;
-    padding: 0.7rem 0.9rem;
-    background: var(--surface-strong);
-    font-size: 0.95rem;
-    font-weight: 500;
+    width: auto;
+    min-width: 180px;
+    padding: 8px 10px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    font-size: 13.5px;
     color: var(--text);
-    cursor: pointer;
-    transition: all 0.2s ease;
-}
-
-.products-toolbar select:hover {
-    border-color: var(--primary);
 }
 
 .products-toolbar select:focus {
-    border-color: var(--primary);
     outline: none;
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
 }
 
 .product-card {
-    transition: all 0.3s ease;
-    cursor: pointer;
-    border: 2px solid var(--border);
-    background: var(--surface-strong);
-    border-radius: 1rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .product-card:hover {
-    transform: translateY(-6px);
-    box-shadow: var(--shadow-lg);
-    border-color: var(--primary);
+    border-color: #adb5bd;
+    box-shadow: var(--shadow);
 }
 
 .product-image {
     display: block;
-    aspect-ratio: 1;
+    aspect-ratio: 1 / 1;
+    background: var(--surface-alt);
     overflow: hidden;
-    background: linear-gradient(135deg, var(--surface) 0%, var(--background) 100%);
-    border-radius: 1rem 1rem 0 0;
 }
 
 .product-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.35s ease;
-}
-
-.product-card:hover .product-image img {
-    transform: scale(1.08);
 }
 
 .product-info {
-    padding: 1.25rem;
-}
-
-.product-info a {
-    color: inherit;
-    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 3px;
+    padding: 14px 16px 16px;
 }
 
 .product-info h3 {
-    font-size: 1.05rem;
-    margin-bottom: 0.7rem;
-    color: var(--text);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    transition: color 0.2s ease;
+    font-size: 14.5px;
     font-weight: 600;
+    line-height: 1.35;
+    color: var(--text);
+    margin-bottom: 2px;
+    transition: color 0.15s ease;
 }
 
-.product-info a:hover h3 {
+.product-info h3:hover {
     color: var(--primary);
 }
 
 .product-price {
-    font-size: 1.05rem;
-    font-weight: 800;
-    background: linear-gradient(135deg, var(--primary), var(--primary-light));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    margin-bottom: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--text);
 }
 
 .product-stock {
-    font-size: 0.9rem;
-    color: var(--text-light);
-    margin-bottom: 1rem;
-    font-weight: 500;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 10px;
 }
 
 .btn-add-cart {
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-    padding: 0.85rem 1rem;
-    background: linear-gradient(135deg, var(--primary), var(--primary-light));
-    color: white;
-    border: none;
-    border-radius: 0.65rem;
-    font-weight: 600;
-    font-size: 0.95rem;
-    cursor: pointer;
-    transition: all 0.25s ease;
+    margin-top: auto;
 }
 
-.btn-add-cart:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+.btn-add-cart svg {
+    width: 16px;
+    height: 16px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.empty-state h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.empty-state p {
+    font-size: 13.5px;
+    color: var(--muted);
 }
 
 .pagination {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1.5rem;
-    margin-top: 2rem;
-    padding: 1rem 0;
+    gap: 14px;
+    margin-top: 28px;
 }
 
 .page-info {
-    font-weight: 600;
-    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--muted);
 }
 
-.empty-state {
-    text-align: center;
-    padding: 4.5rem 2rem;
-    background: var(--surface-strong);
-    border-radius: 16px;
-    border: 1px solid var(--border);
-}
-
-.empty-state h2 {
-    font-size: 1.5rem;
-    margin-bottom: 0.5rem;
-    color: var(--text);
-}
-
-.empty-state p {
-    color: var(--text-light);
-    font-size: 1.1rem;
-}
-
-@media (max-width: 768px) {
-    .products-header {
-        align-items: flex-start;
-    }
-
-    .products-toolbar {
-        justify-content: stretch;
-        flex-direction: column;
-        padding: 0.85rem;
+@media (max-width: 560px) {
+    .products-toolbar select {
+        flex: 1;
+        min-width: 0;
     }
 }

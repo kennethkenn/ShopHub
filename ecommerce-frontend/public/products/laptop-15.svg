@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="15-inch laptop">
+  <rect width="800" height="800" fill="#f1f3f5"/>
+  <ellipse cx="400" cy="586" rx="300" ry="22" fill="#e2e5e9"/>
+  <rect x="190" y="196" width="420" height="286" rx="14" fill="#343a40"/>
+  <rect x="206" y="212" width="388" height="254" rx="6" fill="#ffffff"/>
+  <rect x="232" y="236" width="120" height="12" rx="6" fill="#212529"/>
+  <rect x="232" y="258" width="76" height="7" rx="3.5" fill="#adb5bd"/>
+  <g stroke="#e9ecef" stroke-width="2">
+    <line x1="232" y1="324" x2="566" y2="324"/>
+    <line x1="232" y1="368" x2="566" y2="368"/>
+    <line x1="232" y1="412" x2="566" y2="412"/>
+  </g>
+  <rect x="252" y="358" width="38" height="54" rx="4" fill="#86b7fe"/>
+  <rect x="312" y="322" width="38" height="90" rx="4" fill="#0d6efd"/>
+  <rect x="372" y="338" width="38" height="74" rx="4" fill="#86b7fe"/>
+  <rect x="432" y="294" width="38" height="118" rx="4" fill="#0d6efd"/>
+  <rect x="492" y="346" width="38" height="66" rx="4" fill="#86b7fe"/>
+  <rect x="552" y="310" width="14" height="102" rx="7" fill="#dee2e6"/>
+  <rect x="154" y="482" width="492" height="30" rx="12" fill="#ced4da"/>
+  <rect x="214" y="488" width="372" height="10" rx="5" fill="#adb5bd"/>
+  <rect x="150" y="510" width="500" height="8" rx="4" fill="#adb5bd"/>
+</svg>

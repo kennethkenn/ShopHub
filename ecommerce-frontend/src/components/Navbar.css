@@ -3,208 +3,206 @@
     top: 0;
     left: 0;
     right: 0;
-    background: rgba(248, 250, 252, 0.95);
-    backdrop-filter: blur(14px);
-    border-bottom: 2px solid var(--border-light);
+    height: 64px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
     z-index: 1000;
-    height: 80px;
-    box-shadow: var(--shadow-soft);
 }
 
 .navbar-content {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 20px;
     height: 100%;
-    gap: 2rem;
-    padding: 0 1rem;
 }
 
 .logo {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
-    font-size: 1.4rem;
-    font-weight: 800;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
     color: var(--text);
     white-space: nowrap;
 }
 
 .logo svg {
-    color: var(--secondary);
-    width: 28px;
-    height: 28px;
+    color: var(--primary);
+    width: 22px;
+    height: 22px;
 }
 
 .nav-search {
     flex: 1;
-    max-width: 500px;
+    max-width: 420px;
     position: relative;
+}
+
+.nav-search .search-icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    width: 17px;
+    height: 17px;
+    pointer-events: none;
 }
 
 .nav-search input {
     width: 100%;
-    padding: 0.8rem 1rem 0.8rem 3rem;
-    border: 2px solid var(--border);
-    border-radius: 2.5rem;
-    font-size: 0.95rem;
-    transition: all 0.25s ease;
-    background: rgba(255, 255, 255, 0.8);
+    padding: 8px 12px 8px 36px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    font-size: 13.5px;
+    color: var(--text);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nav-search input::placeholder {
+    color: var(--muted);
 }
 
 .nav-search input:focus {
-    border-color: var(--primary);
-    background: var(--surface-strong);
-    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
-}
-
-.search-icon {
-    position: absolute;
-    left: 1.1rem;
-    top: 50%;
-    transform: translateY(-50%);
-    color: var(--text-light);
+    outline: none;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 2rem;
+    gap: 4px;
 }
 
 .nav-link {
-    font-weight: 600;
-    font-size: 0.95rem;
-    color: var(--text);
-    transition: all 0.2s ease;
-    position: relative;
-    opacity: 0.8;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-light);
+    transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .nav-link:hover {
-    color: var(--primary);
-    opacity: 1;
+    background: var(--surface-alt);
+    color: var(--text);
 }
 
 .cart-link {
     position: relative;
+    padding: 7px 9px;
 }
 
 .cart-badge {
     position: absolute;
-    top: -10px;
-    right: -10px;
-    background: linear-gradient(135deg, var(--primary), var(--primary-light));
-    color: white;
-    border-radius: 50%;
-    width: 22px;
-    height: 22px;
-    display: flex;
+    top: -3px;
+    right: -4px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 99px;
+    background: var(--primary);
+    color: #fff;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 600;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.75rem;
-    font-weight: 700;
-    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+    line-height: 1;
+}
+
+.nav-links .btn {
+    padding: 7px 13px;
+    font-size: 13.5px;
 }
 
 .user-menu {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    cursor: pointer;
-    padding: 0.6rem 1rem;
-    border-radius: 0.6rem;
-    transition: all 0.2s ease;
     position: relative;
-    border: 2px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-light);
+    cursor: default;
 }
 
 .user-menu:hover {
-    background: rgba(37, 99, 235, 0.08);
-    border-color: var(--border);
+    background: var(--surface-alt);
 }
 
-.user-menu:hover .dropdown {
-    display: block;
+.user-menu > svg {
+    color: var(--muted);
 }
 
 .dropdown {
-    display: none;
     position: absolute;
-    top: 100%;
+    top: calc(100% + 6px);
     right: 0;
-    background: var(--surface-strong);
-    border-radius: 0.8rem;
-    border: 2px solid var(--border);
+    min-width: 160px;
+    padding: 4px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
     box-shadow: var(--shadow-lg);
-    min-width: 180px;
-    overflow: hidden;
-    margin-top: 0.5rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
 }
 
-.dropdown:hover {
-    display: block;
+.user-menu:hover .dropdown,
+.user-menu:focus-within .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
 }
 
 .dropdown-item {
-    width: 100%;
-    padding: 0.85rem 1rem;
     display: flex;
     align-items: center;
-    gap: 0.6rem;
-    background: transparent;
-    color: var(--text);
-    font-weight: 500;
-    font-size: 0.95rem;
-    transition: all 0.2s ease;
-    text-decoration: none;
+    gap: 8px;
+    width: 100%;
+    padding: 8px 10px;
     border: 0;
+    border-radius: 4px;
+    background: transparent;
+    font-size: 13.5px;
+    color: var(--text);
     text-align: left;
     cursor: pointer;
 }
 
 .dropdown-item:hover {
-    background: rgba(37, 99, 235, 0.1);
-    color: var(--primary);
+    background: var(--surface-alt);
 }
 
-@media (max-width: 980px) {
-    .navbar-content {
-        gap: 1rem;
-    }
+.dropdown-item svg {
+    color: var(--muted);
+}
 
+@media (max-width: 900px) {
     .nav-search {
-        max-width: 320px;
-    }
-
-    .nav-links {
-        gap: 1rem;
+        display: none;
     }
 }
 
-@media (max-width: 760px) {
-    .navbar {
-        height: auto;
-        padding: 0.75rem 0;
+@media (max-width: 640px) {
+    .nav-link {
+        padding: 7px;
     }
 
-    .navbar-content {
-        flex-wrap: wrap;
-        row-gap: 0.75rem;
-    }
-
-    .logo {
-        font-size: 1.2rem;
-    }
-
-    .nav-search {
-        order: 3;
-        max-width: none;
-        flex-basis: 100%;
-    }
-
-    .nav-links {
-        margin-left: auto;
-        gap: 0.75rem;
+    .user-menu span {
+        display: none;
     }
 }

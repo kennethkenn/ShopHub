@@ -30,11 +30,11 @@ function Orders({ user }) {
 
     const getStatusIcon = (status) => {
         switch (status) {
-            case 'PENDING': return <Clock size={20} color="#f59e0b" />;
-            case 'PROCESSING': return <Package size={20} color="#3b82f6" />;
-            case 'SHIPPED': return <Package size={20} color="#8b5cf6" />;
-            case 'DELIVERED': return <CheckCircle size={20} color="#10b981" />;
-            case 'CANCELLED': return <XCircle size={20} color="#ef4444" />;
+            case 'PENDING': return <Clock size={20} color="#997404" />;
+            case 'PROCESSING': return <Package size={20} color="#0d6efd" />;
+            case 'SHIPPED': return <Package size={20} color="#084298" />;
+            case 'DELIVERED': return <CheckCircle size={20} color="#198754" />;
+            case 'CANCELLED': return <XCircle size={20} color="#dc3545" />;
             default: return <Clock size={20} />;
         }
     };
@@ -91,7 +91,7 @@ function Orders({ user }) {
                                     {(Array.isArray(order.items) ? order.items : []).map(item => (
                                         <div key={item.id} className="order-item">
                                             <img
-                                                src={item.product?.images?.[0]?.imageUrl || 'https://via.placeholder.com/60'}
+                                                src={item.product?.images?.[0]?.imageUrl || '/products/placeholder.svg'}
                                                 alt={item.product?.name || 'Product'}
                                             />
                                             <div className="item-details">

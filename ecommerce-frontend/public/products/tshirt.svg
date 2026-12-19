@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Cotton T-shirt">
+  <rect width="800" height="800" fill="#f1f3f5"/>
+  <ellipse cx="400" cy="622" rx="190" ry="18" fill="#e2e5e9"/>
+  <path d="M300 226 L378 196 Q400 238 422 196 L500 226 L562 296 L510 344 L468 316 L468 588 L332 588 L332 316 L290 344 L238 296 Z" fill="#ffffff" stroke="#ced4da" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M378 196 Q400 238 422 196" fill="none" stroke="#ced4da" stroke-width="4" stroke-linecap="round"/>
+  <path d="M364 208 Q400 258 436 208" fill="none" stroke="#dee2e6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M316 330 L316 572" stroke="#e9ecef" stroke-width="3" stroke-linecap="round"/>
+  <path d="M484 330 L484 572" stroke="#e9ecef" stroke-width="3" stroke-linecap="round"/>
+  <rect x="380" y="316" width="40" height="26" rx="4" fill="#0d6efd"/>
+  <rect x="386" y="324" width="28" height="4" rx="2" fill="#ffffff"/>
+  <rect x="386" y="331" width="18" height="3" rx="1.5" fill="#86b7fe"/>
+</svg>

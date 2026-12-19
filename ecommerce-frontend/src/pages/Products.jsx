@@ -90,7 +90,7 @@ function Products({ addToCart }) {
             <div className="container">
                 <div className="products-header">
                     <h1>{searchQuery ? `Search Results for "${searchQuery}"` : 'All Products'}</h1>
-                    <p>{searchQuery && sortedProducts.length > 0 ? `Found ${sortedProducts.length} results` : 'Browse our complete catalog'}</p>
+                    <p>{searchQuery && sortedProducts.length > 0 ? `Found ${sortedProducts.length} results` : 'Browse the full catalogue'}</p>
                 </div>
 
                 <div className="products-toolbar">
@@ -122,7 +122,7 @@ function Products({ addToCart }) {
                             <div key={product.id} className="product-card card">
                                 <Link to={`/products/${product.id}`} className="product-image">
                                     <img
-                                        src={product.images?.[0]?.imageUrl || 'https://via.placeholder.com/300'}
+                                        src={product.images?.[0]?.imageUrl || '/products/placeholder.svg'}
                                         alt={product.name}
                                     />
                                 </Link>

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, ShoppingBag, TrendingUp, Shield } from 'lucide-react';
+import { ArrowRight, ShoppingBag, CreditCard, Package } from 'lucide-react';
 import './Home.css';
 
 function Home() {
@@ -9,49 +9,47 @@ function Home() {
                 <div className="container">
                     <div className="hero-layout">
                         <div className="hero-content">
-                            <span className="hero-kicker">Smart shopping, faster delivery</span>
+                            <span className="hero-kicker">Online store</span>
                             <h1 className="hero-title">
-                                Premium Products,
-                                <br />
-                                <span className="gradient-text">Delivered Fast</span>
+                                Everyday products, straightforward checkout.
                             </h1>
                             <p className="hero-subtitle">
-                                Discover curated essentials with trustworthy pricing, secure checkout,
-                                and smooth order tracking from cart to doorstep.
+                                Browse the catalogue, manage your cart and follow every order
+                                from payment to delivery in one place.
                             </p>
                             <div className="hero-buttons">
-                                <Link to="/login" className="btn btn-primary btn-large">
-                                    Shop Now <ArrowRight size={20} />
+                                <Link to="/products" className="btn btn-primary btn-large">
+                                    Browse products <ArrowRight size={18} />
                                 </Link>
-                                <Link to="/products" className="btn btn-outline btn-large">
-                                    Browse Catalog
+                                <Link to="/register" className="btn btn-outline btn-large">
+                                    Create account
                                 </Link>
                             </div>
                             <div className="hero-highlights">
-                                <span>24h dispatch</span>
-                                <span>Secure payments</span>
-                                <span>Easy returns</span>
+                                <span>Card &amp; M-Pesa payments</span>
+                                <span>Order history</span>
+                                <span>Admin dashboard</span>
                             </div>
                         </div>
 
-                        <div className="hero-panel card">
-                            <h3>Today on ShopHub</h3>
+                        <aside className="hero-panel">
+                            <h3>What&apos;s inside</h3>
                             <div className="hero-panel-row">
-                                <strong>980+</strong>
-                                <span>Active products</span>
+                                <strong>Catalogue</strong>
+                                <span>Search, filter by category and sort products by price or name.</span>
                             </div>
                             <div className="hero-panel-row">
-                                <strong>4.9/5</strong>
-                                <span>Average rating</span>
+                                <strong>Checkout</strong>
+                                <span>Pay with Stripe card payments or M-Pesa mobile money.</span>
                             </div>
                             <div className="hero-panel-row">
-                                <strong>99.2%</strong>
-                                <span>Order success rate</span>
+                                <strong>Account</strong>
+                                <span>Save your cart, track orders and manage your profile.</span>
                             </div>
-                            <Link to="/products" className="btn btn-secondary btn-large hero-panel-btn">
-                                Explore Deals
+                            <Link to="/products" className="btn btn-secondary hero-panel-btn">
+                                View catalogue
                             </Link>
-                        </div>
+                        </aside>
                     </div>
                 </div>
             </section>
@@ -61,24 +59,24 @@ function Home() {
                     <div className="grid grid-3">
                         <div className="feature-card">
                             <div className="feature-icon">
-                                <ShoppingBag size={32} />
+                                <ShoppingBag size={20} />
                             </div>
-                            <h3>Wide Selection</h3>
-                            <p>Thousands of products across multiple categories</p>
+                            <h3>Product catalogue</h3>
+                            <p>Browse by category, search by name and sort by price.</p>
                         </div>
                         <div className="feature-card">
                             <div className="feature-icon">
-                                <TrendingUp size={32} />
+                                <CreditCard size={20} />
                             </div>
-                            <h3>Best Prices</h3>
-                            <p>Competitive pricing with regular discounts and offers</p>
+                            <h3>Flexible payment</h3>
+                            <p>Stripe card checkout and M-Pesa mobile money flows.</p>
                         </div>
                         <div className="feature-card">
                             <div className="feature-icon">
-                                <Shield size={32} />
+                                <Package size={20} />
                             </div>
-                            <h3>Secure Payment</h3>
-                            <p>Stripe and M-Pesa integration for safe transactions</p>
+                            <h3>Order tracking</h3>
+                            <p>Review past orders and their status from your account.</p>
                         </div>
                     </div>
                 </div>
@@ -87,11 +85,18 @@ function Home() {
             <section className="cta">
                 <div className="container">
                     <div className="cta-content">
-                        <h2>Ready to Start Shopping?</h2>
-                        <p>Join thousands of satisfied customers today</p>
-                        <Link to="/register" className="btn btn-secondary btn-large">
-                            Create Account
-                        </Link>
+                        <div>
+                            <h2>Ready to start shopping?</h2>
+                            <p>Create an account to save your cart and track orders.</p>
+                        </div>
+                        <div className="cta-actions">
+                            <Link to="/register" className="btn btn-secondary btn-large">
+                                Create account
+                            </Link>
+                            <Link to="/login" className="btn btn-outline-light btn-large">
+                                Sign in
+                            </Link>
+                        </div>
                     </div>
                 </div>
             </section>

@@ -49,7 +49,7 @@ function DashboardHome({ stats, salesSeries, onExport, canManageUsers }) {
                 </div>
                 <div className="stat-card card">
                     <div className="stat-icon stat-icon-orders">
-                        <ShoppingBag size={32} color="var(--secondary)" />
+                        <ShoppingBag size={32} color="#495057" />
                     </div>
                     <div className="stat-info">
                         <span className="stat-label">Total Orders</span>
@@ -58,7 +58,7 @@ function DashboardHome({ stats, salesSeries, onExport, canManageUsers }) {
                 </div>
                 <div className="stat-card card">
                     <div className="stat-icon stat-icon-low-stock">
-                        <Package size={32} color="var(--primary-dark)" />
+                        <Package size={32} color="#0d6efd" />
                     </div>
                     <div className="stat-info">
                         <span className="stat-label">Active / Low Stock</span>
@@ -67,7 +67,7 @@ function DashboardHome({ stats, salesSeries, onExport, canManageUsers }) {
                 </div>
                 <div className="stat-card card">
                     <div className="stat-icon stat-icon-pending">
-                        <ShoppingBag size={32} color="var(--secondary)" />
+                        <ShoppingBag size={32} color="#495057" />
                     </div>
                     <div className="stat-info">
                         <span className="stat-label">Pending Orders</span>
@@ -75,8 +75,8 @@ function DashboardHome({ stats, salesSeries, onExport, canManageUsers }) {
                     </div>
                 </div>
                 <div className="stat-card card">
-                    <div className="stat-icon" style={{ background: 'rgba(234, 179, 8, 0.1)' }}>
-                        <MessageSquare size={32} color="#ca8a04" />
+                    <div className="stat-icon" style={{ background: '#fff3cd' }}>
+                        <MessageSquare size={32} color="#997404" />
                     </div>
                     <div className="stat-info">
                         <span className="stat-label">Pending Reviews</span>
@@ -85,8 +85,8 @@ function DashboardHome({ stats, salesSeries, onExport, canManageUsers }) {
                     </div>
                 </div>
                 <div className="stat-card card">
-                    <div className="stat-icon" style={{ background: 'rgba(234, 179, 8, 0.1)' }}>
-                        <Star size={32} color="#ca8a04" />
+                    <div className="stat-icon" style={{ background: '#fff3cd' }}>
+                        <Star size={32} color="#997404" />
                     </div>
                     <div className="stat-info">
                         <span className="stat-label">Avg Rating</span>
@@ -94,8 +94,8 @@ function DashboardHome({ stats, salesSeries, onExport, canManageUsers }) {
                     </div>
                 </div>
                 <div className="stat-card card">
-                    <div className="stat-icon" style={{ background: 'rgba(22, 163, 74, 0.1)' }}>
-                        <TrendingUp size={32} color="#16a34a" />
+                    <div className="stat-icon" style={{ background: '#d1e7dd' }}>
+                        <TrendingUp size={32} color="#198754" />
                     </div>
                     <div className="stat-info">
                         <span className="stat-label">Success Rate</span>
@@ -379,8 +379,8 @@ function ReviewManagement({ reviews, loading, onRefresh, onApprove, onDelete }) 
                                             <Star
                                                 key={i}
                                                 size={14}
-                                                fill={i < review.rating ? '#fbbf24' : 'none'}
-                                                color="#fbbf24"
+                                                fill={i < review.rating ? '#e0a800' : 'none'}
+                                                color="#e0a800"
                                             />
                                         ))}
                                     </div>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Running shoes">
+  <rect width="800" height="800" fill="#f1f3f5"/>
+  <ellipse cx="400" cy="600" rx="240" ry="20" fill="#e2e5e9"/>
+  <path d="M238 530 Q246 572 292 572 L552 572 Q578 568 572 540 L560 530 Z" fill="#0d6efd"/>
+  <path d="M234 500 Q232 522 244 536 L566 536 Q580 522 566 502 Z" fill="#ffffff" stroke="#ced4da" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M252 502 Q252 414 322 404 L382 458 Q432 440 472 410 Q522 388 558 458 L566 502 Z" fill="#e9ecef" stroke="#adb5bd" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M518 438 Q560 446 566 502 L498 502 Q500 458 518 438 Z" fill="#ffffff" stroke="#adb5bd" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M252 442 Q268 418 300 412 L300 502 L252 502 Z" fill="#495057"/>
+  <path d="M330 486 Q408 462 480 490" fill="none" stroke="#0d6efd" stroke-width="12" stroke-linecap="round"/>
+  <g stroke="#343a40" stroke-width="7" stroke-linecap="round">
+    <line x1="392" y1="452" x2="420" y2="432"/>
+    <line x1="412" y1="462" x2="440" y2="442"/>
+    <line x1="432" y1="468" x2="460" y2="450"/>
+  </g>
+  <path d="M268 552 L552 552" stroke="#0b5ed7" stroke-width="6" stroke-linecap="round"/>
+</svg>

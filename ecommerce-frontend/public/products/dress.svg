@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Summer dress">
+  <rect width="800" height="800" fill="#f1f3f5"/>
+  <ellipse cx="400" cy="620" rx="170" ry="18" fill="#e2e5e9"/>
+  <path d="M356 228 L350 286" stroke="#8fa0b4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M444 228 L450 286" stroke="#8fa0b4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M334 288 Q368 268 400 306 Q432 268 466 288 L452 392 L512 584 Q400 614 288 584 L348 392 Z" fill="#a9b7c6" stroke="#93a4b7" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M356 286 Q380 304 400 306 Q420 304 444 286" fill="none" stroke="#93a4b7" stroke-width="4" stroke-linecap="round"/>
+  <rect x="342" y="382" width="116" height="18" rx="5" fill="#0d6efd"/>
+  <path d="M372 420 L340 574" stroke="#98a9bb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M428 420 L460 574" stroke="#98a9bb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M400 420 L400 588" stroke="#98a9bb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M302 572 Q400 598 498 572" fill="none" stroke="#93a4b7" stroke-width="4" stroke-linecap="round"/>
+</svg>

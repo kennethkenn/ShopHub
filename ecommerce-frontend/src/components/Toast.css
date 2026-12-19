@@ -1,24 +1,25 @@
 .toast {
     position: fixed;
-    top: 100px;
+    top: 80px;
     right: 20px;
-    background: var(--surface-strong);
-    border-radius: 0.85rem;
-    padding: 1.1rem 1.5rem;
-    box-shadow: var(--shadow-lg);
     display: flex;
     align-items: center;
-    gap: 0.9rem;
-    min-width: 320px;
-    max-width: 520px;
+    gap: 10px;
+    min-width: 300px;
+    max-width: 460px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--primary);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-lg);
     z-index: 10000;
-    animation: slideIn 0.35s ease-out;
-    border: 2px solid transparent;
+    animation: slideIn 0.2s ease-out;
 }
 
 @keyframes slideIn {
     from {
-        transform: translateX(420px);
+        transform: translateX(24px);
         opacity: 0;
     }
 
@@ -30,22 +31,24 @@
 
 .toast-success {
     border-left-color: var(--success);
-    border-color: var(--success-light);
 }
 
 .toast-error {
-    border-left-color: var(--error);
-    border-color: var(--error-light);
+    border-left-color: var(--danger);
 }
 
 .toast-info {
-    border-left-color: var(--info);
-    border-color: rgba(8, 145, 178, 0.2);
+    border-left-color: var(--primary);
 }
 
 .toast-icon {
+    display: inline-flex;
     flex-shrink: 0;
-    font-size: 1.2rem;
+}
+
+.toast-icon svg {
+    width: 18px;
+    height: 18px;
 }
 
 .toast-success .toast-icon {
@@ -53,34 +56,34 @@
 }
 
 .toast-error .toast-icon {
-    color: var(--error);
+    color: var(--danger);
 }
 
 .toast-info .toast-icon {
-    color: var(--info);
+    color: var(--primary);
 }
 
 .toast-message {
     flex: 1;
-    color: var(--text);
+    font-size: 13.5px;
     font-weight: 500;
-    font-size: 0.95rem;
+    color: var(--text);
 }
 
 .toast-close {
-    background: none;
-    border: none;
-    cursor: pointer;
-    color: var(--text-light);
-    padding: 0.3rem;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: all 0.2s ease;
+    padding: 4px;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    cursor: pointer;
+    border-radius: 4px;
     flex-shrink: 0;
 }
 
 .toast-close:hover {
     color: var(--text);
-    transform: scale(1.15);
+    background: var(--surface-alt);
 }

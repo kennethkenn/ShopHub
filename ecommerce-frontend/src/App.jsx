@@ -209,7 +209,7 @@ function App() {
                         } />
                         <Route path="/checkout" element={
                             <ProtectedRoute user={user} isHydrating={isHydrating}>
-                                <Checkout cart={cart} clearCart={clearCart} showToast={showToast} />
+                                <Checkout cart={cart} cartReady={cartReady} clearCart={clearCart} showToast={showToast} />
                             </ProtectedRoute>
                         } />
                         <Route path="/login" element={
