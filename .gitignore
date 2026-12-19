@@ -4,16 +4,30 @@
 *.iml
 *.iws
 *.ipr
-.DS_Store
 
 # Environment variables
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-error.log*
 
 # Logs
 *.log
 logs/
 
 # OS
+.DS_Store
 Thumbs.db

@@ -1,134 +1,113 @@
-# E-Commerce Platform - Modern & Premium Shopping Experience
+# ShopHub — E-Commerce Platform
 
-A full-stack, state-of-the-art e-commerce platform built with Spring Boot and React, featuring a high-contrast premium design system, real-time analytics, and integrated review management.
+A full-stack e-commerce application built with Spring Boot and React. It covers a product catalogue, cart, JWT authentication, order history, a basic checkout flow with Stripe and M-Pesa payment hooks, customer reviews and an admin dashboard.
 
-## Home Page - Hero Section
-![Home Page - Hero Section](screenshots/home.png)
+![ShopHub product catalogue preview](screenshots/preview.png)
 
-## Product Catalog
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Product Catalog
 ![Product Catalog](screenshots/products.png)
 
-## Product Details - Gallery View
+### Product Details
 ![Product Details](screenshots/product_details.png)
 
-## Orders List
-![Order List](screenshots/orders.png)
+### Orders
+![Orders](screenshots/orders.png)
 
+## Features
 
-## ✨ Core Features
+- **Storefront**: Product catalogue with categories, search and sorting, product detail pages and image gallery.
+- **Cart & Checkout**: Persistent cart, quantity updates, checkout form and order history.
+- **Accounts**: Registration and login with JWT-based authentication; admin role for management.
+- **Admin Dashboard**: Order overview, product management and store statistics.
+- **Reviews**: Customer product reviews with moderation support.
+- **Payments**: Stripe and M-Pesa integration hooks (test credentials required to process real payments).
 
-- 💎 **Premium UI**: Modern, glassmorphic design system with a curated high-contrast palette.
-- 📊 **Real-time Admin Dashboard**: Advanced statistics, sales trends, and inventory tracking.
-- 🛡️ **Review Management**: Moderated customer review system with verified purchase tracking.
-- 🖼️ **Dynamic Gallery**: Responsive, side-by-side product image gallery with smooth transitions.
-- 🔗 **Multilingual Payments**: Integrated support for Stripe and M-Pesa.
-- 🚀 **Performance Optimized**: Lazy loading, unified API calls, and efficient state management.
+## Tech Stack
+
+- **Backend**: Java, Spring Boot, Spring Security, Spring Data JPA, Flyway
+- **Frontend**: React, Vite, React Router, Axios
+- **Database**: PostgreSQL
+
+## Project Structure
+
+```text
+ecommerce-backend/    Spring Boot REST API
+  src/main/java/com/ecommerce/
+    controller/       REST endpoints
+    service/          Business logic
+    repository/       Data access
+    model/            JPA entities
+    security/         JWT and authentication
+  src/main/resources/
+    application.yml
+    db/migration/     Flyway scripts
+ecommerce-frontend/   React + Vite UI
+  src/
+    components/
+    pages/
+    services/
+screenshots/          README images
+```
 
 ## Quick Start
 
-### Backend Setup
-1. **Install PostgreSQL**
-   ```bash
-   # Create database
-   CREATE DATABASE ecommerce_db;
-   CREATE USER ecommerce_user WITH PASSWORD 'your_password';
-   GRANT ALL PRIVILEGES ON DATABASE ecommerce_db TO ecommerce_user;
-   ```
+### 1. Database
 
-2. **Set Environment Variables**
-   ```bash
-   set DB_PASSWORD=your_password
-   set JWT_SECRET=your-256-bit-secret-key-base64-encoded
-   set STRIPE_SECRET_KEY=sk_test_your_stripe_key
-   set MPESA_CONSUMER_KEY=your_mpesa_key
-   set MPESA_CONSUMER_SECRET=your_mpesa_secret
-   ```
+Create a PostgreSQL database and user:
 
-3. **Run Backend**
-   ```bash
-   cd ecommerce-backend
-   mvn spring-boot:run
-   ```
-   Backend starts on http://localhost:8080
+```sql
+CREATE DATABASE ecommerce_db;
+CREATE USER ecommerce_user WITH PASSWORD 'your_password';
+GRANT ALL PRIVILEGES ON DATABASE ecommerce_db TO ecommerce_user;
+```
 
-### Frontend Setup
-1. **Install Dependencies**
-   ```bash
-   cd ecommerce-frontend
-   npm install
-   ```
+### 2. Backend
 
-2. **Run Frontend**
-   ```bash
-   npm run dev
-   ```
-   Frontend starts on http://localhost:5173
+Set the required environment variables:
+
+```powershell
+set DB_PASSWORD=your_password
+set JWT_SECRET=your-256-bit-secret-key-base64-encoded
+set STRIPE_SECRET_KEY=sk_test_your_stripe_key
+set MPESA_CONSUMER_KEY=your_mpesa_key
+set MPESA_CONSUMER_SECRET=your_mpesa_secret
+```
+
+Then start the API:
+
+```powershell
+cd ecommerce-backend
+mvn spring-boot:run
+```
+
+The backend starts on `http://localhost:8080`. See `ENVIRONMENT_VARIABLES.md` for the full list of supported variables.
+
+### 3. Frontend
+
+```powershell
+cd ecommerce-frontend
+npm install
+npm run dev
+```
+
+The frontend starts on `http://localhost:5173`.
 
 ## Default Credentials
-- **Admin**: admin@ecommerce.com / admin123
-- **Demo Customer**: demo@example.com / admin123
 
-## Testing Checklist
+Seeded accounts for local development:
 
-### ✅ Authentication
-- [ ] Register new user
-- [ ] Login with credentials
-- [ ] JWT token stored
-- [ ] Protected routes work
+- **Admin**: `admin@ecommerce.com` / `admin123`
+- **Demo customer**: `demo@example.com` / `admin123`
 
-### ✅ Product Catalog
-- [ ] View all products
-- [ ] Product pagination
-- [ ] Product detail view
-- [ ] Add to cart
+## API Documentation
 
-### ✅ Shopping Cart
-- [ ] Add products
-- [ ] Update quantities
-- [ ] Remove items
-- [ ] Cart persistence
+See `API_DOCUMENTATION.md` for the endpoint reference.
 
-### ✅ Checkout & Orders
-- [ ] Complete checkout form
-- [ ] Select payment method
-- [ ] Create order
-- [ ] View order history
+## Notes
 
-### ✅ Admin Dashboard
-- [ ] View statistics
-- [ ] Access restricted to admins
-- [ ] Quick actions work
-
-## Project Structure
-```
-D:\Projects\Ecommerce\
-├── ecommerce-backend\          # Spring Boot API
-│   ├── src\main\java\com\ecommerce\
-│   │   ├── model\              # JPA entities
-│   │   ├── repository\         # Data access
-│   │   ├── service\            # Business logic
-│   │   ├── controller\         # REST endpoints
-│   │   ├── security\           # JWT & auth
-│   │   └── config\             # Configuration
-│   └── src\main\resources\
-│       ├── application.yml     # App config
-│       └── db\migration\       # Flyway scripts
-│
-└── ecommerce-frontend\         # React UI
-    ├── src\
-    │   ├── components\         # Reusable components
-    │   ├── pages\              # Route pages
-    │   ├── services\           # API client
-    │   └── App.jsx             # Main app
-    └── package.json
-
-```
-
-## API Endpoints
-See `API_DOCUMENTATION.md` for complete list.
-
-## Next Steps
-1. Configure real Stripe/M-Pesa credentials
-2. Add product images
-3. Test payment flows
-4. Deploy to production
+- Payment providers are wired for test mode; real transactions require your own Stripe and M-Pesa credentials.
