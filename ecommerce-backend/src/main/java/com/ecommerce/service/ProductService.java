@@ -26,9 +26,17 @@ public class ProductService {
         return productRepository.findByActiveTrue(pageable);
     }
 
+    @Transactional(readOnly = true)
     public Product getProductById(Long id) {
-        return productRepository.findById(id)
+        Product product = productRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Product not found"));
+        // Only expose approved reviews publicly
+        if (product.getReviews() != null) {
+            product.setReviews(product.getReviews().stream()
+                    .filter(r -> Boolean.TRUE.equals(r.getApproved()))
+                    .toList());
+        }
+        return product;
     }
 
     public Page<Product> getProductsByCategory(Long categoryId, Pageable pageable) {

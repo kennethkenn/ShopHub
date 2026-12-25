@@ -68,10 +68,11 @@ public class Product {
 
     // Helper methods
     public Double getAverageRating() {
-        if (reviews.isEmpty()) {
+        List<Review> approved = reviews.stream().filter(r -> Boolean.TRUE.equals(r.getApproved())).toList();
+        if (approved.isEmpty()) {
             return 0.0;
         }
-        return reviews.stream()
+        return approved.stream()
                 .mapToInt(Review::getRating)
                 .average()
                 .orElse(0.0);

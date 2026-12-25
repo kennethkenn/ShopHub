@@ -1,4 +1,4 @@
-# ShopHub — E-Commerce Platform
+# ShopHub - E-Commerce Platform
 
 A full-stack e-commerce application built with Spring Boot and React. It covers a product catalogue, cart, JWT authentication, order history, a basic checkout flow with Stripe and M-Pesa payment hooks, customer reviews and an admin dashboard.
 
@@ -7,22 +7,28 @@ A full-stack e-commerce application built with Spring Boot and React. It covers 
 ## Screenshots
 
 ### Home Page
+
 ![Home Page](screenshots/home.png)
 
 ### Product Catalogue
+
 ![Product Catalogue](screenshots/products.png)
 
 ### Product Details
+
 ![Product Details](screenshots/product_details.png)
 
 ### Cart and Checkout
+
 ![Shopping Cart](screenshots/cart.png)
 ![Checkout](screenshots/checkout.png)
 
 ### Orders
+
 ![Orders](screenshots/orders.png)
 
 ### Admin Dashboard
+
 ![Admin Dashboard](screenshots/admin.png)
 ![Admin Product Management](screenshots/admin-products.png)
 
